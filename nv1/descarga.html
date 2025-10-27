@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UWork</title>
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com"> 
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/owl.carousel.css">
+    <link rel="stylesheet" href="assets/css/owl.theme.default.css">
+    <link rel="stylesheet" href="assets/css/mystyle.css">
+    <link rel="stylesheet" href="assets/css/menu.css">
+    <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.js"></script>
+    <style>
+        /* Tus estilos existentes aquí */
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .home-hero {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            padding: 50px 0;
+            background-color: #005869; /* Fondo verdeazul */
+            color: #ffffff; /* Texto blanco */
+            height: 100vh; /* Ocupa el 100% del viewport height */
+            text-align: center;
+        }
+
+        .content {
+            background-color: #ffffff; /* Fondo blanco */
+            border-radius: 20px; /* Bordes redondeados */
+            padding: 40px; /* Espaciado interno ajustado */
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Sombra */
+            max-width: 1000px; /* Ancho máximo del contenido */
+            text-align: center;
+            width: 70%; /* Ancho del contenido, ajustable */
+            margin-bottom: 50px; /* Espacio inferior */
+            animation: fadeIn 1s ease; /* Animación de entrada */
+            display: flex; /* Ajuste para alinear imagen y texto */
+            justify-content: center; /* Ajuste para alinear imagen y texto */
+            align-items: center; /* Ajuste para alinear imagen y texto */
+            flex-direction: row; /* Alineación en fila para escritorio */
+        }
+
+        .content img {
+            max-width: 120px; /* Ancho máximo de la imagen del logo */
+            margin-right: 20px; /* Espacio derecho entre imagen y texto */
+            margin-bottom: 0; /* Eliminar el margen inferior de la imagen */
+        }
+
+        .text {
+            color: #000000; /* Texto negro */
+            font-weight: 500; /* Peso de la fuente */
+            font-size: 1.5rem; /* Tamaño de la fuente */
+            margin-bottom: 20px; /* Espaciado inferior */
+            animation: slideInLeft 1s ease; /* Animación de entrada */
+            text-align: center; /* Alineación del texto centrado */
+            flex: 1; /* Que el texto ocupe el espacio restante */
+        }
+
+        .download-links {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px; /* Espaciado entre los enlaces de descarga */
+            margin-top: 20px; /* Espaciado superior */
+        }
+
+        .download-links a {
+            display: inline-block;
+            opacity: 0.9; /* Opacidad inicial */
+            transition: opacity 0.3s ease; /* Transición de opacidad */
+        }
+
+        .download-links a:hover {
+            opacity: 1; /* Opacidad al pasar el ratón */
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @media only screen and (max-width: 1366px) and (min-width: 1024px) {
+            .home-hero {
+                padding-top: 130px; /* Ajuste del padding superior para 1366px */
+            }
+            .content {
+                padding: 40px; /* Ajuste de padding para dispositivos entre 1024px y 1366px */
+                width: 80%; /* Ancho del contenido para dispositivos entre 1024px y 1366px */
+                max-width: 2000px; /* Reducir aún más el ancho máximo */
+            }
+        }
+
+        @media only screen and (max-width: 1024px) {
+            .content {
+                padding: 50px; /* Ajuste de padding para dispositivos de 1024px hacia abajo */
+                width: 85%; /* Ancho reducido para dispositivos móviles */
+                max-width: 800px; /* Reducir aún más el ancho máximo para pantallas pequeñas */
+                flex-direction: column; /* Cambio a columna en dispositivos móviles */
+            }
+
+            .content img {
+                max-width: 100px; /* Reducir el tamaño de la imagen en dispositivos móviles */
+                margin-right: 0; /* Eliminar el margen derecho en dispositivos móviles */
+                margin-bottom: 20px; /* Agregar margen inferior para separar la imagen del texto */
+            }
+
+            .text {
+                text-align: center; /* Centrar el texto en dispositivos móviles */
+            }
+        }
+
+        @media only screen and (max-width: 768px) {
+            .content {
+                padding: 20px; /* Ajuste de padding adicional para dispositivos móviles pequeños */
+                width: 90%; /* Ancho reducido para dispositivos móviles pequeños */
+                max-width: 600px; /* Ajuste máximo para dispositivos móviles pequeños */
+            }
+        }
+
+        @media only screen and (max-width: 480px) {
+            .content {
+                padding: 15px; /* Ajuste de padding adicional para dispositivos móviles muy pequeños */
+                width: 95%; /* Ancho reducido para dispositivos móviles muy pequeños */
+                max-width: 400px; /* Ajuste máximo para dispositivos móviles muy pequeños */
+            }
+        }
+
+        .images-text-container {
+            display: flex; /* Usa flexbox para alinear elementos en una fila */
+            justify-content: center; /* Alinea los elementos al centro horizontalmente */
+            gap: 20px; /* Espacio entre las imágenes */
+        }
+        
+        .image-container {
+            flex: 1; /* Hace que los contenedores de imagen ocupen el mismo espacio */
+        }
+        
+        @media (max-width: 268px) {
+            .images-text-container {
+                flex-direction: column; /* Cambia a una disposición de columna en dispositivos móviles */
+                align-items: center; /* Alinea los elementos al centro verticalmente en dispositivos móviles */
+            }
+        }
+
+        /* Animación para resaltar el texto */
+        @keyframes textHighlight {
+            0% {
+                color: #ffffff; /* Color inicial blanco */
+                text-shadow: none; /* Sin sombra de texto al inicio */
+                transform: scale(1); /* Escala inicial */
+            }
+            50% {
+                color: #f7b731; /* Color intermedio dorado */
+                text-shadow: 0 0 10px rgba(247, 183, 49, 0.8); /* Sombra suave de texto */
+                transform: scale(1.1); /* Escala ligeramente agrandada */
+            }
+            100% {
+                color: #ffffff; /* Color final blanco */
+                text-shadow: none; /* Sin sombra de texto al final */
+                transform: scale(1); /* Escala de regreso a la normalidad */
+            }
+        }
+
+        /* Aplicar la animación al título */
+        .text h1 {
+            margin-bottom: 20px;
+            animation: textHighlight 4s infinite; /* Animación continua */
+        }
+    </style>
+
+</head>
+
+<body>
+    <a href="https://wa.me/56988547069?text=Hola%20estoy%20interesado%20en%20UWork" class="chat-icon">
+        <img src="assets/images/chat-icon.png" alt="">
+    </a>
+    
+    <div class="laptop_menu_logo_div laptop">
+        <a href="index.html"><img class="laptop_menu_logo laptop_menu_logo-color" src="assets/images/uwork-logo.png" alt=""></a>
+        <a href="index.html"><img class="laptop_menu_logo laptop_menu_logo-white" src="assets/images/uwork-logo.png" alt=""></a>
+
+        <div class="social-container">
+            <a href="https://www.instagram.com/uwork_uandes/?hl=es-la" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/UWorkbyUANDES" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.linkedin.com/company/uwork-by-uandes/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+    </div>
+    
+    <div class="hamburger_div">
+        <img class="hamburger_logo" src="assets/images/uwork-logo.png" alt="UWork Logo">
+        <ul class="hamburger" id="navButton">
+            <li class="hamburger_icon" id="hambIconOne"></li>
+            <li class="hamburger_icon" id="hambIconTwo"></li>
+            <li class="hamburger_icon" id="hambIconThree"></li>
+        </ul>
+    </div>
+    
+    <nav class="menu" id="menu">
+        <a class="menu-link" href="index.html"><span>Inicio</span></a>
+        <a class="menu-link" href="https://u-work.secure.force.com/UWork"><span>Mi cuenta</span></a>
+        <a class="menu-link" href="faq.html"><span>FAQ</span></a>
+        <a class="menu-link" href="#preguntas"><span>Tutoriales</span></a>
+
+        <div class="social-container-menu">
+            <a href="https://www.instagram.com/uwork_uandes/?hl=es-la" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/UWorkbyUANDES" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.linkedin.com/company/uwork-by-uandes/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+    </nav>
+
+    <div id="promo" style="display:none;">
+        <a href="#"><img src="assets/images/pop-up.jpg" alt="Promo"></a>
+    </div>
+
+    <!-- Contenido principal -->
+    <div class="home-hero">
+        <div class="content">
+            <div class="images-text-container">
+                <div class="image-container">
+                    <img src="assets/images/uworkapp.webp" alt="UWork App Image" style="max-width: 150px;">
+                </div>
+                <div class="image-container">
+                    <img src="assets/images/uworkapp2.webp" alt="Otra Imagen" style="max-width: 150px;">
+                </div>
+            </div>
+            <div class="text">
+                <h1>Descarga la Aplicación UWork</h1>
+                <p>Disfruta de nuestros servicios en cualquier lugar. Descarga la aplicación UWork para Android e iPhone ahora mismo.</p>
+                <div class="download-links">
+                    <a href="https://play.google.com/store/apps/details?id=com.empdigital.uworkphonix&pcampaignid=web_share" target="_blank">
+                        <img src="assets/images/googleplay.webp" alt="Download UWork for Android">
+                    </a>
+                    <a href="https://apps.apple.com/cl/app/uwork-estudiantes/id6497650764" target="_blank">
+                        <img src="assets/images/appstore.webp" alt="Download UWork for iPhone">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+
+    <script src="assets/js/swc.js"></script>
+    <script>
+        $(document).ready(function(){
+            $(".hist-car-init").owlCarousel({
+                items: 1,
+                loop: true,
+                nav: true,
+                dots: true,
+                autoplay: false,
+            });
+            $(".owl-prev").html('<span class="previous">&lt;</span>');
+            $(".owl-next").html('<span class="next">&gt;</span>');
+        });
+
+        $(document).ready(function(){
+            $(".brand-carousel").owlCarousel({
+                loop: true,
+                nav: true,
+                responsive : {
+                    0 : {
+                        items: 1,
+                    },
+                    480 : {
+                        items: 3,
+                    },
+                    768 : {
+                        items: 4,
+                    }
+                },
+                dots: false,
+                autoplay: true,
+                autoplayTimeout: 3500,
+                autoplayHoverPause: true
+            });
+            $(".owl-prev").html('<span class="previous"><</span>');
+            $(".owl-next").html('<span class="next">></span>');
+        });
+    
+
+    </script>
+
+    
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/owl.carousel.js"></script>
+    <script src="assets/js/myscript.js"></script>
+</body>
+</html>

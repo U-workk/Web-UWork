@@ -1,0 +1,6 @@
+
+RewriteEngine on
+RewriteCond %{HTTP_HOST} ^u\-work\.cl$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.u\-work\.cl$
+RewriteRule ^/?$ "https\:\/\/www\.u\-work\.org\/" [R=301,L]
+
